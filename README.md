@@ -4,9 +4,9 @@ A Machine Learning application that classifies brain MRI images using HOG (Histo
 
 🎯 Objective
 
-Analyze MRI images and predict tumor categories using image processing and Machine Learning techniques.
+To analyze brain MRI images and predict tumor categories using image processing and Machine Learning techniques.
 
-✨ Features
+✨ Key Features
 
 - 🧠 Brain MRI Image Classification
 - 🔍 HOG (Histogram of Oriented Gradients) Feature Extraction
@@ -14,7 +14,7 @@ Analyze MRI images and predict tumor categories using image processing and Machi
 - 🧹 Image Preprocessing
 - 📊 Model Performance Evaluation
 - ⚡ Real-Time MRI Image Prediction
-- 🌐 Interactive Streamlit Web App
+- 🌐 Interactive Streamlit Web Application
 
 🛠️ Tech Stack
 
